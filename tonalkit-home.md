@@ -1,8 +1,8 @@
-<html><head></head><body><h1>tonekit</h1>
-<p>tonekit grades lexical tone from a short recording, on-device and iOS-first. It's a Rust library
+<html><head></head><body><h1>tonalkit</h1>
+<p>tonalkit grades lexical tone from a short recording, on-device and iOS-first. It's a Rust library
 with Swift (UniFFI) and Python (PyO3) bindings. Mandarin is the first language pack, and more
 languages and accents are meant to follow as data, not code.</p>
-<p><code>tonekit</code> is the working name of the crates and APIs; this repository is <code>tonalkit</code>.</p>
+<p><code>tonalkit</code> is the working name of the crates and APIs; this repository is <code>tonalkit</code>.</p>
 <h2>Start here</h2>
 
 If you want to… | Read
@@ -26,14 +26,14 @@ can rescore;</li>
 <li>or as a full assessment of an intended reading, with per-syllable probabilities and advice such
 as "start higher".</li>
 </ul>
-<p>Grading is always relative to the targets and accent the caller supplies. tonekit never identifies
-a speaker, their first language or their origin, and it keeps no audio.</p></body></html># tonekit
+<p>Grading is always relative to the targets and accent the caller supplies. tonalkit never identifies
+a speaker, their first language or their origin, and it keeps no audio.</p></body></html># tonalkit
 
-tonekit grades lexical tone from a short recording, on-device and iOS-first. It's a Rust library
+tonalkit grades lexical tone from a short recording, on-device and iOS-first. It's a Rust library
 with Swift (UniFFI) and Python (PyO3) bindings. Mandarin is the first language pack, and more
 languages and accents are meant to follow as data, not code.
 
-`tonekit` is the working name of the crates and APIs; this repository is `tonalkit`.
+`tonalkit` is the working name of the crates and APIs; this repository is `tonalkit`.
 
 ## Start here
 
@@ -58,5 +58,5 @@ register, and one tone shape per syllable. That analysis can then be scored many
 - or as a full assessment of an intended reading, with per-syllable probabilities and advice such
   as "start higher".
 
-Grading is always relative to the targets and accent the caller supplies. tonekit never identifies
+Grading is always relative to the targets and accent the caller supplies. tonalkit never identifies
 a speaker, their first language or their origin, and it keeps no audio.
